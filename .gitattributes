@@ -1,0 +1,6 @@
+# Normalize ordinary text to LF on all operating systems.
+* text=auto eol=lf
+
+# Keep the original bytes of ASCII art (including CRLF).
+obrazky/**/*.txt -text !eol whitespace=cr-at-eol
+chatgpt/nacvik/**/*.txt -text !eol whitespace=cr-at-eol

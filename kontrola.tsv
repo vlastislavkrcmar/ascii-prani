@@ -1,0 +1,201 @@
+id	soubor	kategorie	orientace	kompozice	sloupce	radky	ASCII	CRLF	limit	uvodni_prazdne_radky	puvod
+001	obrazky/podzim/001-dl-p-strom.txt	podzim	p	obrazek nad textem	31	31	OK	OK	OK	0	edice-03
+002	obrazky/podzim/002-dl-l-strom.txt	podzim	l	panorama, jeden radek prani	75	20	OK	OK	OK	0	edice-03
+003	obrazky/podzim/003-dl-p-houby.txt	podzim	p	obrazek nad textem	30	27	OK	OK	OK	0	edice-03
+004	obrazky/podzim/004-dl-l-houby.txt	podzim	l	obrazek vedle textu	77	19	OK	OK	OK	0	edice-03
+005	obrazky/podzim/005-dl-p-jezek.txt	podzim	p	obrazek nad textem	30	25	OK	OK	OK	0	edice-03
+006	obrazky/podzim/006-dl-l-jezek.txt	podzim	l	obrazek vedle textu	78	17	OK	OK	OK	0	edice-03
+007	obrazky/jaro/007-dl-p-snezenky.txt	jaro	p	obrazek nad textem	31	27	OK	OK	OK	0	edice-03
+008	obrazky/jaro/008-dl-l-snezenky.txt	jaro	l	panorama, jeden radek prani	77	20	OK	OK	OK	0	edice-03
+009	obrazky/jaro/009-dl-p-tulipany.txt	jaro	p	obrazek nad textem	30	27	OK	OK	OK	0	edice-03
+010	obrazky/jaro/010-dl-l-tulipany.txt	jaro	l	panorama, jeden radek prani	82	16	OK	OK	OK	0	edice-03
+011	obrazky/jaro/011-dl-p-hnizdo.txt	jaro	p	obrazek nad textem	35	33	OK	OK	OK	0	edice-03
+012	obrazky/jaro/012-dl-l-hnizdo.txt	jaro	l	panorama, jeden radek prani	73	20	OK	OK	OK	0	edice-03
+013	obrazky/leto/013-dl-p-plachetnice.txt	leto	p	obrazek nad textem	30	27	OK	OK	OK	0	edice-03
+014	obrazky/leto/014-dl-l-plachetnice.txt	leto	l	panorama, jeden radek prani	77	20	OK	OK	OK	0	edice-03
+015	obrazky/leto/015-dl-p-slunecnice.txt	leto	p	obrazek nad textem	29	27	OK	OK	OK	0	edice-03
+016	obrazky/leto/016-dl-l-slunecnice.txt	leto	l	obrazek vedle textu	76	19	OK	OK	OK	0	edice-03
+017	obrazky/leto/017-dl-p-hory.txt	leto	p	obrazek nad textem	36	34	OK	OK	OK	0	edice-03
+018	obrazky/leto/018-dl-l-hory.txt	leto	l	panorama, jeden radek prani	76	22	OK	OK	OK	0	edice-03
+019	obrazky/zima/019-dl-p-snehulak.txt	zima	p	obrazek nad textem	30	28	OK	OK	OK	0	edice-03
+020	obrazky/zima/020-dl-l-snehulak.txt	zima	l	obrazek vedle textu	77	20	OK	OK	OK	0	edice-03
+021	obrazky/zima/021-dl-p-chalupa.txt	zima	p	obrazek nad textem	36	31	OK	OK	OK	0	edice-03
+022	obrazky/zima/022-dl-l-chalupa.txt	zima	l	panorama, jeden radek prani	77	21	OK	OK	OK	0	edice-03
+023	obrazky/zima/023-dl-p-smrky.txt	zima	p	obrazek nad textem	30	27	OK	OK	OK	0	edice-03
+024	obrazky/zima/024-dl-l-smrky.txt	zima	l	panorama, jeden radek prani	75	20	OK	OK	OK	0	edice-03
+025	obrazky/jmeniny/025-dl-p-kytice.txt	jmeniny	p	obrazek nad textem	36	32	OK	OK	OK	0	edice-03
+026	obrazky/jmeniny/026-dl-l-kytice.txt	jmeniny	l	obrazek vedle textu	78	19	OK	OK	OK	0	edice-03
+027	obrazky/jmeniny/027-dl-p-ctyrlistek.txt	jmeniny	p	obrazek nad textem	31	27	OK	OK	OK	0	edice-03
+028	obrazky/jmeniny/028-dl-l-ctyrlistek.txt	jmeniny	l	obrazek vedle textu	77	19	OK	OK	OK	0	edice-03
+029	obrazky/jmeniny/029-dl-p-ptacek.txt	jmeniny	p	obrazek nad textem	30	26	OK	OK	OK	0	edice-03
+030	obrazky/jmeniny/030-dl-l-ptacek.txt	jmeniny	l	obrazek vedle textu	77	18	OK	OK	OK	0	edice-03
+031	obrazky/narozeniny/031-dl-p-dort.txt	narozeniny	p	obrazek nad textem	35	35	OK	OK	OK	0	edice-03
+032	obrazky/narozeniny/032-dl-l-dort.txt	narozeniny	l	obrazek vedle textu	78	21	OK	OK	OK	0	edice-03
+033	obrazky/narozeniny/033-dl-p-balonky.txt	narozeniny	p	obrazek nad textem	30	28	OK	OK	OK	0	edice-03
+034	obrazky/narozeniny/034-dl-l-balonky.txt	narozeniny	l	obrazek vedle textu	76	20	OK	OK	OK	0	edice-03
+035	obrazky/narozeniny/035-dl-p-cesta.txt	narozeniny	p	obrazek nad textem	35	36	OK	OK	OK	0	edice-03
+036	obrazky/narozeniny/036-dl-l-cesta.txt	narozeniny	l	panorama, jeden radek prani	79	22	OK	OK	OK	0	edice-03
+037	obrazky/vanoce/037-dl-p-stromek.txt	vanoce	p	obrazek nad textem	35	33	OK	OK	OK	0	edice-03
+038	obrazky/vanoce/038-dl-l-stromek.txt	vanoce	l	obrazek vedle textu	77	20	OK	OK	OK	0	edice-03
+039	obrazky/vanoce/039-dl-p-zvony.txt	vanoce	p	obrazek nad textem	29	27	OK	OK	OK	0	edice-03
+040	obrazky/vanoce/040-dl-l-zvony.txt	vanoce	l	obrazek vedle textu	75	19	OK	OK	OK	0	edice-03
+041	obrazky/vanoce/041-dl-p-pernicek.txt	vanoce	p	obrazek nad textem	29	25	OK	OK	OK	0	edice-03
+042	obrazky/vanoce/042-dl-l-pernicek.txt	vanoce	l	obrazek vedle textu	76	17	OK	OK	OK	0	edice-03
+043	obrazky/velikonoce/043-dl-p-kraslice.txt	velikonoce	p	obrazek nad textem	29	26	OK	OK	OK	0	edice-03
+044	obrazky/velikonoce/044-dl-l-kraslice.txt	velikonoce	l	obrazek vedle textu	76	18	OK	OK	OK	0	edice-03
+045	obrazky/velikonoce/045-dl-p-zajic.txt	velikonoce	p	obrazek nad textem	30	27	OK	OK	OK	0	edice-03
+046	obrazky/velikonoce/046-dl-l-zajic.txt	velikonoce	l	obrazek vedle textu	76	19	OK	OK	OK	0	edice-03
+047	obrazky/velikonoce/047-dl-p-pomlazka.txt	velikonoce	p	obrazek nad textem	30	37	OK	OK	OK	0	edice-03
+048	obrazky/velikonoce/048-dl-l-pomlazka.txt	velikonoce	l	panorama, jeden radek prani	78	21	OK	OK	OK	0	edice-03
+049	obrazky/vyznamne_dny/049-dl-p-alan-turing.txt	vyznamne_dny	p	obrazek nad textem	33	34	OK	OK	OK	0	edice-03
+050	obrazky/vyznamne_dny/050-dl-l-alan-turing.txt	vyznamne_dny	l	obrazek vedle textu	80	21	OK	OK	OK	0	edice-03
+051	obrazky/jaro/051-dl-p-motyl.txt	jaro	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+052	obrazky/jaro/052-dl-l-motyl.txt	jaro	l	panorama, jeden radek prani	74	18	OK	OK	OK	0	nove
+053	obrazky/jaro/053-dl-p-dest.txt	jaro	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+054	obrazky/jaro/054-dl-l-dest.txt	jaro	l	panorama, jeden radek prani	74	18	OK	OK	OK	0	nove
+055	obrazky/jaro/055-dl-p-vetvicka.txt	jaro	p	obrazek nad textem	34	27	OK	OK	OK	0	nove
+056	obrazky/jaro/056-dl-l-vetvicka.txt	jaro	l	obrazek vedle textu	80	21	OK	OK	OK	0	nove
+057	obrazky/leto/057-dl-p-vodopad.txt	leto	p	obrazek nad textem	34	22	OK	OK	OK	0	nove
+058	obrazky/leto/058-dl-l-vodopad.txt	leto	l	panorama, jeden radek prani	75	18	OK	OK	OK	0	nove
+059	obrazky/leto/059-dl-p-stan.txt	leto	p	obrazek nad textem	35	25	OK	OK	OK	0	nove
+060	obrazky/leto/060-dl-l-stan.txt	leto	l	panorama, jeden radek prani	73	17	OK	OK	OK	0	nove
+061	obrazky/leto/061-dl-p-zmrzlina.txt	leto	p	obrazek nad textem	34	23	OK	OK	OK	0	nove
+062	obrazky/leto/062-dl-l-zmrzlina.txt	leto	l	obrazek vedle textu	80	17	OK	OK	OK	0	nove
+063	obrazky/podzim/063-dl-p-drak.txt	podzim	p	obrazek nad textem	35	29	OK	OK	OK	0	nove
+064	obrazky/podzim/064-dl-l-drak.txt	podzim	l	panorama, jeden radek prani	76	21	OK	OK	OK	0	nove
+065	obrazky/podzim/065-dl-p-kastany.txt	podzim	p	obrazek nad textem	33	25	OK	OK	OK	0	nove
+066	obrazky/podzim/066-dl-l-kastany.txt	podzim	l	obrazek vedle textu	80	19	OK	OK	OK	0	nove
+067	obrazky/podzim/067-dl-p-dyne.txt	podzim	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+068	obrazky/podzim/068-dl-l-dyne.txt	podzim	l	obrazek vedle textu	80	17	OK	OK	OK	0	nove
+069	obrazky/zima/069-dl-p-krmitko.txt	zima	p	obrazek nad textem	32	25	OK	OK	OK	0	nove
+070	obrazky/zima/070-dl-l-krmitko.txt	zima	l	panorama, jeden radek prani	75	18	OK	OK	OK	0	nove
+071	obrazky/zima/071-dl-p-brusle.txt	zima	p	obrazek nad textem	34	24	OK	OK	OK	0	nove
+072	obrazky/zima/072-dl-l-brusle.txt	zima	l	obrazek vedle textu	81	18	OK	OK	OK	0	nove
+073	obrazky/zima/073-dl-p-vlocka.txt	zima	p	obrazek nad textem	34	23	OK	OK	OK	0	nove
+074	obrazky/zima/074-dl-l-vlocka.txt	zima	l	panorama, jeden radek prani	72	20	OK	OK	OK	0	nove
+075	obrazky/jmeniny/075-dl-p-ruze.txt	jmeniny	p	obrazek nad textem	35	26	OK	OK	OK	0	nove
+076	obrazky/jmeniny/076-dl-l-ruze.txt	jmeniny	l	obrazek vedle textu	80	20	OK	OK	OK	0	nove
+077	obrazky/jmeniny/077-dl-p-zvonky.txt	jmeniny	p	obrazek nad textem	34	26	OK	OK	OK	0	nove
+078	obrazky/jmeniny/078-dl-l-zvonky.txt	jmeniny	l	obrazek vedle textu	79	20	OK	OK	OK	0	nove
+079	obrazky/jmeniny/079-dl-p-obalky.txt	jmeniny	p	obrazek nad textem	36	24	OK	OK	OK	0	nove
+080	obrazky/jmeniny/080-dl-l-obalky.txt	jmeniny	l	obrazek vedle textu	80	18	OK	OK	OK	0	nove
+081	obrazky/narozeniny/081-dl-p-dar.txt	narozeniny	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+082	obrazky/narozeniny/082-dl-l-dar.txt	narozeniny	l	obrazek vedle textu	79	17	OK	OK	OK	0	nove
+083	obrazky/narozeniny/083-dl-p-hodiny.txt	narozeniny	p	obrazek nad textem	36	26	OK	OK	OK	0	nove
+084	obrazky/narozeniny/084-dl-l-hodiny.txt	narozeniny	l	obrazek vedle textu	80	20	OK	OK	OK	0	nove
+085	obrazky/narozeniny/085-dl-p-svicka.txt	narozeniny	p	obrazek nad textem	33	27	OK	OK	OK	0	nove
+086	obrazky/narozeniny/086-dl-l-svicka.txt	narozeniny	l	obrazek vedle textu	80	21	OK	OK	OK	0	nove
+087	obrazky/vanoce/087-dl-p-kometa.txt	vanoce	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+088	obrazky/vanoce/088-dl-l-kometa.txt	vanoce	l	panorama, jeden radek prani	75	17	OK	OK	OK	0	nove
+089	obrazky/vanoce/089-dl-p-betlem.txt	vanoce	p	obrazek nad textem	36	27	OK	OK	OK	0	nove
+090	obrazky/vanoce/090-dl-l-betlem.txt	vanoce	l	panorama, jeden radek prani	74	19	OK	OK	OK	0	nove
+091	obrazky/vanoce/091-dl-p-svicen.txt	vanoce	p	obrazek nad textem	34	21	OK	OK	OK	0	nove
+092	obrazky/vanoce/092-dl-l-svicen.txt	vanoce	l	obrazek vedle textu	80	15	OK	OK	OK	0	nove
+093	obrazky/velikonoce/093-dl-p-kuratko.txt	velikonoce	p	obrazek nad textem	32	24	OK	OK	OK	0	nove
+094	obrazky/velikonoce/094-dl-l-kuratko.txt	velikonoce	l	obrazek vedle textu	78	18	OK	OK	OK	0	nove
+095	obrazky/velikonoce/095-dl-p-kosik.txt	velikonoce	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+096	obrazky/velikonoce/096-dl-l-kosik.txt	velikonoce	l	obrazek vedle textu	81	17	OK	OK	OK	0	nove
+097	obrazky/velikonoce/097-dl-p-jivove-kocicky.txt	velikonoce	p	obrazek nad textem	34	27	OK	OK	OK	0	nove
+098	obrazky/velikonoce/098-dl-l-jivove-kocicky.txt	velikonoce	l	panorama, jeden radek prani	73	19	OK	OK	OK	0	nove
+099	obrazky/vyznamne_dny/099-dl-p-den-zeme.txt	vyznamne_dny	p	obrazek nad textem	33	24	OK	OK	OK	0	nove
+100	obrazky/vyznamne_dny/100-dl-l-den-zeme.txt	vyznamne_dny	l	panorama, jeden radek prani	73	19	OK	OK	OK	0	nove
+101	obrazky/vyznamne_dny/101-dl-p-den-pi.txt	vyznamne_dny	p	obrazek nad textem	34	24	OK	OK	OK	0	nove
+102	obrazky/vyznamne_dny/102-dl-l-den-pi.txt	vyznamne_dny	l	obrazek vedle textu	79	18	OK	OK	OK	0	nove
+103	obrazky/vyznamne_dny/103-dl-p-den-miru.txt	vyznamne_dny	p	obrazek nad textem	35	21	OK	OK	OK	0	nove
+104	obrazky/vyznamne_dny/104-dl-l-den-miru.txt	vyznamne_dny	l	panorama, jeden radek prani	74	20	OK	OK	OK	0	nove
+105	obrazky/vyznamne_dny/105-dl-p-den-zen.txt	vyznamne_dny	p	obrazek nad textem	35	27	OK	OK	OK	0	nove
+106	obrazky/vyznamne_dny/106-dl-l-den-zen.txt	vyznamne_dny	l	obrazek vedle textu	81	21	OK	OK	OK	0	nove
+107	obrazky/vyznamne_dny/107-dl-p-lidska-prava.txt	vyznamne_dny	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+108	obrazky/vyznamne_dny/108-dl-l-lidska-prava.txt	vyznamne_dny	l	obrazek vedle textu	79	17	OK	OK	OK	0	nove
+109	obrazky/pratelstvi/109-dl-p-most.txt	pratelstvi	p	obrazek nad textem	35	20	OK	OK	OK	0	nove
+110	obrazky/pratelstvi/110-dl-l-most.txt	pratelstvi	l	panorama, jeden radek prani	72	18	OK	OK	OK	0	nove
+111	obrazky/pratelstvi/111-dl-p-dva-stromy.txt	pratelstvi	p	obrazek nad textem	36	22	OK	OK	OK	0	nove
+112	obrazky/pratelstvi/112-dl-l-dva-stromy.txt	pratelstvi	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+113	obrazky/pratelstvi/113-dl-p-dve-zidle.txt	pratelstvi	p	obrazek nad textem	36	21	OK	OK	OK	0	nove
+114	obrazky/pratelstvi/114-dl-l-dve-zidle.txt	pratelstvi	l	obrazek vedle textu	80	15	OK	OK	OK	0	nove
+115	obrazky/pratelstvi/115-dl-p-dopis.txt	pratelstvi	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+116	obrazky/pratelstvi/116-dl-l-dopis.txt	pratelstvi	l	obrazek vedle textu	80	18	OK	OK	OK	0	nove
+117	obrazky/pratelstvi/117-dl-p-puzzle.txt	pratelstvi	p	obrazek nad textem	36	24	OK	OK	OK	0	nove
+118	obrazky/pratelstvi/118-dl-l-puzzle.txt	pratelstvi	l	obrazek vedle textu	79	18	OK	OK	OK	0	nove
+119	obrazky/pratelstvi/119-dl-p-kompas-pratelstvi.txt	pratelstvi	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+120	obrazky/pratelstvi/120-dl-l-kompas-pratelstvi.txt	pratelstvi	l	obrazek vedle textu	81	17	OK	OK	OK	0	nove
+121	obrazky/laska/121-dl-p-labute.txt	laska	p	obrazek nad textem	35	21	OK	OK	OK	0	nove
+122	obrazky/laska/122-dl-l-labute.txt	laska	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+123	obrazky/laska/123-dl-p-srdce.txt	laska	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+124	obrazky/laska/124-dl-l-srdce.txt	laska	l	obrazek vedle textu	81	18	OK	OK	OK	0	nove
+125	obrazky/laska/125-dl-p-hvezdy.txt	laska	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+126	obrazky/laska/126-dl-l-hvezdy.txt	laska	l	panorama, jeden radek prani	73	19	OK	OK	OK	0	nove
+127	obrazky/laska/127-dl-p-dve-svicky.txt	laska	p	obrazek nad textem	35	22	OK	OK	OK	0	nove
+128	obrazky/laska/128-dl-l-dve-svicky.txt	laska	l	obrazek vedle textu	79	16	OK	OK	OK	0	nove
+129	obrazky/laska/129-dl-p-uzel.txt	laska	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+130	obrazky/laska/130-dl-l-uzel.txt	laska	l	obrazek vedle textu	80	18	OK	OK	OK	0	nove
+131	obrazky/podekovani/131-dl-p-otevrena-dlan.txt	podekovani	p	obrazek nad textem	33	25	OK	OK	OK	0	nove
+132	obrazky/podekovani/132-dl-l-otevrena-dlan.txt	podekovani	l	obrazek vedle textu	81	19	OK	OK	OK	0	nove
+133	obrazky/podekovani/133-dl-p-kvetina.txt	podekovani	p	obrazek nad textem	32	24	OK	OK	OK	0	nove
+134	obrazky/podekovani/134-dl-l-kvetina.txt	podekovani	l	obrazek vedle textu	81	18	OK	OK	OK	0	nove
+135	obrazky/podekovani/135-dl-p-med.txt	podekovani	p	obrazek nad textem	33	23	OK	OK	OK	0	nove
+136	obrazky/podekovani/136-dl-l-med.txt	podekovani	l	obrazek vedle textu	79	17	OK	OK	OK	0	nove
+137	obrazky/podekovani/137-dl-p-otevrene-dvere.txt	podekovani	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+138	obrazky/podekovani/138-dl-l-otevrene-dvere.txt	podekovani	l	obrazek vedle textu	80	18	OK	OK	OK	0	nove
+139	obrazky/podekovani/139-dl-p-konvice.txt	podekovani	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+140	obrazky/podekovani/140-dl-l-konvice.txt	podekovani	l	obrazek vedle textu	80	17	OK	OK	OK	0	nove
+141	obrazky/nadeje/141-dl-p-majak.txt	nadeje	p	obrazek nad textem	34	24	OK	OK	OK	0	nove
+142	obrazky/nadeje/142-dl-l-majak.txt	nadeje	l	panorama, jeden radek prani	75	20	OK	OK	OK	0	nove
+143	obrazky/nadeje/143-dl-p-seminko.txt	nadeje	p	obrazek nad textem	34	26	OK	OK	OK	0	nove
+144	obrazky/nadeje/144-dl-l-seminko.txt	nadeje	l	obrazek vedle textu	80	20	OK	OK	OK	0	nove
+145	obrazky/nadeje/145-dl-p-vychod-slunce.txt	nadeje	p	obrazek nad textem	34	20	OK	OK	OK	0	nove
+146	obrazky/nadeje/146-dl-l-vychod-slunce.txt	nadeje	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+147	obrazky/nadeje/147-dl-p-schody.txt	nadeje	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+148	obrazky/nadeje/148-dl-l-schody.txt	nadeje	l	obrazek vedle textu	79	17	OK	OK	OK	0	nove
+149	obrazky/nadeje/149-dl-p-destnik.txt	nadeje	p	obrazek nad textem	36	26	OK	OK	OK	0	nove
+150	obrazky/nadeje/150-dl-l-destnik.txt	nadeje	l	obrazek vedle textu	79	20	OK	OK	OK	0	nove
+151	obrazky/moudrost/151-dl-p-sova.txt	moudrost	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+152	obrazky/moudrost/152-dl-l-sova.txt	moudrost	l	panorama, jeden radek prani	73	18	OK	OK	OK	0	nove
+153	obrazky/moudrost/153-dl-p-kniha.txt	moudrost	p	obrazek nad textem	36	22	OK	OK	OK	0	nove
+154	obrazky/moudrost/154-dl-l-kniha.txt	moudrost	l	obrazek vedle textu	79	16	OK	OK	OK	0	nove
+155	obrazky/moudrost/155-dl-p-strom-zivota.txt	moudrost	p	obrazek nad textem	36	25	OK	OK	OK	0	nove
+156	obrazky/moudrost/156-dl-l-strom-zivota.txt	moudrost	l	obrazek vedle textu	81	19	OK	OK	OK	0	nove
+157	obrazky/moudrost/157-dl-p-lucerna.txt	moudrost	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+158	obrazky/moudrost/158-dl-l-lucerna.txt	moudrost	l	obrazek vedle textu	79	18	OK	OK	OK	0	nove
+159	obrazky/moudrost/159-dl-p-rovnovaha.txt	moudrost	p	obrazek nad textem	36	20	OK	OK	OK	0	nove
+160	obrazky/moudrost/160-dl-l-rovnovaha.txt	moudrost	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+161	obrazky/veda/161-dl-p-pocitac.txt	veda	p	obrazek nad textem	34	26	OK	OK	OK	0	nove
+162	obrazky/veda/162-dl-l-pocitac.txt	veda	l	obrazek vedle textu	80	20	OK	OK	OK	0	nove
+163	obrazky/veda/163-dl-p-atom.txt	veda	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+164	obrazky/veda/164-dl-l-atom.txt	veda	l	obrazek vedle textu	80	17	OK	OK	OK	0	nove
+165	obrazky/veda/165-dl-p-dalekohled.txt	veda	p	obrazek nad textem	34	26	OK	OK	OK	0	nove
+166	obrazky/veda/166-dl-l-dalekohled.txt	veda	l	panorama, jeden radek prani	74	23	OK	OK	OK	0	nove
+167	obrazky/veda/167-dl-p-ozubena-kola.txt	veda	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+168	obrazky/veda/168-dl-l-ozubena-kola.txt	veda	l	obrazek vedle textu	80	17	OK	OK	OK	0	nove
+169	obrazky/veda/169-dl-p-mikroskop.txt	veda	p	obrazek nad textem	36	25	OK	OK	OK	0	nove
+170	obrazky/veda/170-dl-l-mikroskop.txt	veda	l	obrazek vedle textu	81	19	OK	OK	OK	0	nove
+171	obrazky/cestovani/171-dl-p-vlak.txt	cestovani	p	obrazek nad textem	35	22	OK	OK	OK	0	nove
+172	obrazky/cestovani/172-dl-l-vlak.txt	cestovani	l	panorama, jeden radek prani	75	20	OK	OK	OK	0	nove
+173	obrazky/cestovani/173-dl-p-balon.txt	cestovani	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+174	obrazky/cestovani/174-dl-l-balon.txt	cestovani	l	panorama, jeden radek prani	74	21	OK	OK	OK	0	nove
+175	obrazky/cestovani/175-dl-p-mapa.txt	cestovani	p	obrazek nad textem	35	20	OK	OK	OK	0	nove
+176	obrazky/cestovani/176-dl-l-mapa.txt	cestovani	l	obrazek vedle textu	81	14	OK	OK	OK	0	nove
+177	obrazky/cestovani/177-dl-p-kolo.txt	cestovani	p	obrazek nad textem	35	23	OK	OK	OK	0	nove
+178	obrazky/cestovani/178-dl-l-kolo.txt	cestovani	l	panorama, jeden radek prani	75	22	OK	OK	OK	0	nove
+179	obrazky/cestovani/179-dl-p-rozcestnik.txt	cestovani	p	obrazek nad textem	34	24	OK	OK	OK	0	nove
+180	obrazky/cestovani/180-dl-l-rozcestnik.txt	cestovani	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+181	obrazky/hudba/181-dl-p-klavir.txt	hudba	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+182	obrazky/hudba/182-dl-l-klavir.txt	hudba	l	panorama, jeden radek prani	74	16	OK	OK	OK	0	nove
+183	obrazky/hudba/183-dl-p-housle.txt	hudba	p	obrazek nad textem	36	26	OK	OK	OK	0	nove
+184	obrazky/hudba/184-dl-l-housle.txt	hudba	l	obrazek vedle textu	81	20	OK	OK	OK	0	nove
+185	obrazky/hudba/185-dl-p-kytara.txt	hudba	p	obrazek nad textem	33	26	OK	OK	OK	0	nove
+186	obrazky/hudba/186-dl-l-kytara.txt	hudba	l	obrazek vedle textu	81	20	OK	OK	OK	0	nove
+187	obrazky/hudba/187-dl-p-paleta.txt	hudba	p	obrazek nad textem	35	24	OK	OK	OK	0	nove
+188	obrazky/hudba/188-dl-l-paleta.txt	hudba	l	obrazek vedle textu	80	18	OK	OK	OK	0	nove
+189	obrazky/hudba/189-dl-p-tancici-noty.txt	hudba	p	obrazek nad textem	36	23	OK	OK	OK	0	nove
+190	obrazky/hudba/190-dl-l-tancici-noty.txt	hudba	l	panorama, jeden radek prani	75	17	OK	OK	OK	0	nove
+191	obrazky/pro_radost/191-dl-p-kocka.txt	pro_radost	p	obrazek nad textem	34	22	OK	OK	OK	0	nove
+192	obrazky/pro_radost/192-dl-l-kocka.txt	pro_radost	l	obrazek vedle textu	80	16	OK	OK	OK	0	nove
+193	obrazky/pro_radost/193-dl-p-kava.txt	pro_radost	p	obrazek nad textem	34	21	OK	OK	OK	0	nove
+194	obrazky/pro_radost/194-dl-l-kava.txt	pro_radost	l	obrazek vedle textu	81	15	OK	OK	OK	0	nove
+195	obrazky/pro_radost/195-dl-p-snek.txt	pro_radost	p	obrazek nad textem	34	20	OK	OK	OK	0	nove
+196	obrazky/pro_radost/196-dl-l-snek.txt	pro_radost	l	panorama, jeden radek prani	73	19	OK	OK	OK	0	nove
+197	obrazky/pro_radost/197-dl-p-rybka.txt	pro_radost	p	obrazek nad textem	33	21	OK	OK	OK	0	nove
+198	obrazky/pro_radost/198-dl-l-rybka.txt	pro_radost	l	panorama, jeden radek prani	75	19	OK	OK	OK	0	nove
+199	obrazky/pro_radost/199-dl-p-duha.txt	pro_radost	p	obrazek nad textem	37	20	OK	OK	OK	0	nove
+200	obrazky/pro_radost/200-dl-l-duha.txt	pro_radost	l	panorama, jeden radek prani	74	17	OK	OK	OK	0	nove

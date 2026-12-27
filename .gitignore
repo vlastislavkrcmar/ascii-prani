@@ -1,0 +1,13 @@
+# PhpStorm / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Python
+__pycache__/
+*.pyc
+
+# Local archives and private references
+*.zip
+chatgpt/nacvik/puvodni_predlohy/

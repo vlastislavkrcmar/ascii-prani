@@ -1,0 +1,18 @@
+              _..----.._
+           .-'          `-.
+         .'                `.
+        /                    \
+       |          |           |
+       |          |     r     |                     14. BREZNA - DEN PI
+       |          +---------->|
+       |          |           |             Cislo pi pripomina, ze i jednoduchy
+       |          |           |               kruh ukryva nekonecnou hloubku.
+        \                    /
+         `.                .'                Preji Ti radost z otazek a odvahu
+           `-._        _.-'                     objevovat vlastni odpovedi.
+               `------'
+
+             C = 2*pi*r
+
+        3.141592653589793238
+         46264338327950288...
